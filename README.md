@@ -21,7 +21,6 @@ For every product you will find its **BRD / DSN circuit design source files** (c
 | [reComputer Industrial J201](/reComputer%20Jetson%20carrier%20board/reComputer%20Industrial%20J201/) | [README](/reComputer%20Jetson%20carrier%20board/reComputer%20Industrial%20J201/README.md) | Industrial carrier board for Jetson Xavier NX / TX2 NX |
 | [reComputer Industrial J30-J40](/reComputer%20Jetson%20carrier%20board/reComputer%20Industrial%20J30-J40/) | — | Industrial carrier board series for Jetson Orin NX / Orin Nano |
 | [reComputer J202](/reComputer%20Jetson%20carrier%20board/reComputer%20J202/) | [README](/reComputer%20Jetson%20carrier%20board/reComputer%20J202/README.md) | Carrier board for Jetson Xavier NX / TX2 NX |
-| [reComputer J301-J401](/reComputer%20Jetson%20carrier%20board/reComputer%20J301-J401/) | — | Carrier board for Jetson Orin NX / Orin Nano |
 | [reComputer J401](/reComputer%20Jetson%20carrier%20board/reComputer%20J401/) | [README](/reComputer%20Jetson%20carrier%20board/reComputer%20J401/README.md) | Carrier board for Jetson Orin NX / Orin Nano |
 | [reComputer J401B](/reComputer%20Jetson%20carrier%20board/reComputer%20J401B/) | — | Carrier board for Jetson Orin NX / Orin Nano |
 | [reComputer J101](/reComputer%20Jetson%20carrier%20board/reComputer%20J101/) | — | Carrier board for Jetson Nano / TX2 NX |
@@ -46,7 +45,7 @@ For every product you will find its **BRD / DSN circuit design source files** (c
 | [Jetson Xavier AGX H01](/reComputer%20Jetson%20carrier%20board/Jetson%20Xavier%20AGX%20H01/) | — | Carrier board & dev kit for Jetson AGX Xavier |
 | [Jetson-Mate](/reComputer%20Jetson%20carrier%20board/Jetson-Mate/) | — | Expansion board and accessory pack |
 
-> 27 reComputer / mini-PC products above. Design-source carriers (BRD/DSN/PDF) are archived for the main boards; the remaining folders carry full asset sets (datasheet / 3D / schematic / firmware / certificates) per product.
+> 26 reComputer / mini-PC products above. Design-source carriers (BRD/DSN/PDF) are archived for the main boards; the remaining folders carry full asset sets (datasheet / 3D / schematic / firmware / certificates) per product.
 
 ### reServer Jetson carrier boards
 
